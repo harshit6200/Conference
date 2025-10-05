@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>conference</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Web site created using create-react-app" />
+  <link rel="icon" href="/favicon.png" />
+  <link rel="manifest" href="/manifest.json"/>
+</head>
+
+<body>
+  <noscript>You need to enable JavaScript to run this app.</noscript>
+  <div class="dhiwise-code" id="root">
+    <!-- Visible placeholder so a totally blank page is easier to diagnose -->
+    <div id="app-placeholder" style="font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial;padding:32px;text-align:center;color:#374151;">
+      Loading application... if this message remains visible, open the browser console to see runtime errors.
+    </div>
+  </div>
+  <script>
+    // If React doesn't mount within 3s, show a clearer message and add a click-to-reload helper.
+    setTimeout(() => {
+      const placeholder = document.getElementById('app-placeholder');
+      if (placeholder && placeholder.parentElement && placeholder.parentElement.children.length && placeholder.innerText.includes('Loading application')) {
+        placeholder.style.color = '#b91c1c';
+        placeholder.innerHTML = 'Application failed to start. Open DevTools Console (F12) to see errors.<br><button onclick="location.reload()">Reload</button>';
+      }
+    }, 3000);
+  </script>
+  <script type="module" src="/src/index.jsx"></script>
+</body>
+
+</html>
